@@ -1,10 +1,10 @@
-package ru.vladimir13311.ProrgamModes.InputMode;
+package ru.vladimir13311.ProgramModes.InputMode;
 
 import io.vavr.Tuple2;
 import org.apache.commons.text.WordUtils;
 import ru.vladimir13311.Model.Word;
-import ru.vladimir13311.ProrgamModes.Console;
-import ru.vladimir13311.ProrgamModes.OnlyPrintMode.PrintOriginalMode;
+import ru.vladimir13311.ProgramModes.Console;
+import ru.vladimir13311.ProgramModes.OnlyPrintMode.PrintOriginalMode;
 
 import java.io.IOException;
 import java.util.ArrayList;

@@ -4,11 +4,11 @@ package ru.vladimir13311;
 import org.json.simple.parser.ParseException;
 import ru.vladimir13311.Model.DBDriver;
 import ru.vladimir13311.Model.Implementations.FromJSONFileDBDriver;
-import ru.vladimir13311.ProrgamModes.Console;
-import ru.vladimir13311.ProrgamModes.InputMode.InputOriginalWord;
-import ru.vladimir13311.ProrgamModes.InputMode.InputTranslationMode;
-import ru.vladimir13311.ProrgamModes.OnlyPrintMode.PrintOriginalMode;
-import ru.vladimir13311.ProrgamModes.OnlyPrintMode.PrintTranslationsMode;
+import ru.vladimir13311.ProgramModes.Console;
+import ru.vladimir13311.ProgramModes.InputMode.InputOriginalWord;
+import ru.vladimir13311.ProgramModes.InputMode.InputTranslationMode;
+import ru.vladimir13311.ProgramModes.OnlyPrintMode.PrintOriginalMode;
+import ru.vladimir13311.ProgramModes.OnlyPrintMode.PrintTranslationsMode;
 
 import java.io.IOException;
 

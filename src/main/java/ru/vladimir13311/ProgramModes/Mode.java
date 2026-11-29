@@ -1,4 +1,4 @@
-package ru.vladimir13311.ProrgamModes;
+package ru.vladimir13311.ProgramModes;
 
 import ru.vladimir13311.Model.Word;
 

@@ -1,11 +1,7 @@
-package ru.vladimir13311.ProrgamModes.OnlyPrintMode;
+package ru.vladimir13311.ProgramModes.OnlyPrintMode;
 
 import ru.vladimir13311.Model.Word;
-import ru.vladimir13311.ProrgamModes.BaseMode;
-import ru.vladimir13311.ProrgamModes.Mode;
-
-import java.io.IOException;
-import java.util.ArrayList;
+import ru.vladimir13311.ProgramModes.BaseMode;
 
 public class PrintOriginalMode extends BaseMode {
 
