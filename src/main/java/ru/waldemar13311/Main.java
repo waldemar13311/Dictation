@@ -1,7 +1,6 @@
 package ru.waldemar13311;
 
-
-import org.json.simple.parser.ParseException;
+import com.fasterxml.jackson.core.JsonProcessingException;
 import ru.waldemar13311.Model.DBDriver;
 import ru.waldemar13311.Model.Implementations.FromJSONFileDBDriver;
 import ru.waldemar13311.ProgramModes.Console;
@@ -11,20 +10,13 @@ import ru.waldemar13311.ProgramModes.OnlyPrintMode.PrintOriginalMode;
 import ru.waldemar13311.ProgramModes.OnlyPrintMode.PrintTranslationsMode;
 
 import java.io.IOException;
+import java.io.InputStream;
 
 public class Main {
 
     public static void main(String[] args) throws IOException {
-        String pathToFile = args[0];
-
-        DBDriver driver = null;
-        try {
-            driver = new FromJSONFileDBDriver(pathToFile);
-        } catch (ParseException e) {
-            System.out.println("You have an error in your json file");
-            return;
-        } catch (IOException e) {
-            System.out.println("File is not found");
+        DBDriver driver = createDriver(args);
+        if (driver == null) {
             return;
         }
 
@@ -71,5 +63,27 @@ public class Main {
 
             modeSwitcher.startMode(driver.getWords());
         }
+    }
+
+    private static DBDriver createDriver(String[] args) {
+        try {
+            if (args.length > 0) {
+                return new FromJSONFileDBDriver(args[0]);
+            }
+
+            InputStream bundledDictionary = Main.class.getResourceAsStream("/words.json");
+            if (bundledDictionary == null) {
+                System.out.println("Dictionary file is not found. Pass a path to a json file: java -jar Dictation.jar words.json");
+                return null;
+            }
+            return new FromJSONFileDBDriver(bundledDictionary);
+        } catch (JsonProcessingException e) {
+            System.out.println("You have an error in your json file");
+        } catch (IOException e) {
+            System.out.println("File is not found");
+        } catch (IllegalArgumentException e) {
+            System.out.println(e.getMessage());
+        }
+        return null;
     }
 }

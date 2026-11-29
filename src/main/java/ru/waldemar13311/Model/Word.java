@@ -9,7 +9,7 @@ public class Word {
 
     public Word(String original, String[] translationsOfAWord) {
         this.original = original;
-        this.translationsOfAWord = translationsOfAWord;
+        this.translationsOfAWord = translationsOfAWord.clone();
     }
 
     public String getOriginal() {
@@ -17,7 +17,7 @@ public class Word {
     }
 
     public String[] getTranslationsOfAWord() {
-        return translationsOfAWord;
+        return translationsOfAWord.clone();
     }
 
     @Override

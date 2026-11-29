@@ -1,7 +1,7 @@
 package ru.waldemar13311.Model;
 
-import java.util.ArrayList;
+import java.util.List;
 
 public interface DBDriver {
-    ArrayList<Word> getWords();
+    List<Word> getWords();
 }

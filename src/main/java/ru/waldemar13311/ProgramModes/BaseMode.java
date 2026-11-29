@@ -4,6 +4,8 @@ import ru.waldemar13311.Model.Word;
 
 import java.io.IOException;
 import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
 import java.util.Random;
 
 public abstract class BaseMode implements Mode {
@@ -12,34 +14,27 @@ public abstract class BaseMode implements Mode {
     public static final String ANSI_RED = "\u001B[31m";
     public static final String ANSI_GREEN = "\u001B[32m";
 
-    private ArrayList<Word> words;
     private final Random random = new Random();
 
     @Override
-    public void start(ArrayList<Word> words) throws IOException {
-        this.words = words;
+    public void start(List<Word> words) throws IOException {
+        List<Word> queue = new ArrayList<>(words);
+        Collections.shuffle(queue, random);
+        int total = queue.size();
+        int processed = 0;
 
-        while (!isWordsEmpty()) {
-
+        while (!queue.isEmpty()) {
             Console.clear();
-            Word currentWord = getRandomWord();
+            Console.showProgress(processed, total);
+            Word currentWord = queue.remove(queue.size() - 1);
 
             printWord(currentWord);
             enterUsersInput(currentWord);
-
+            processed++;
         }
         Console.clear();
         showEndedMessage();
         Console.inputEmptyEnter();
-    }
-
-    protected boolean isWordsEmpty() {
-        return words.isEmpty();
-    }
-
-    protected Word getRandomWord() {
-        int randomNumber = random.nextInt(words.size());
-        return words.remove(randomNumber);
     }
 
     protected void enterUsersInput(Word word) throws IOException {

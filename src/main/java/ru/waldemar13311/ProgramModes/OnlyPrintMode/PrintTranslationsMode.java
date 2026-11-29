@@ -5,17 +5,21 @@ import ru.waldemar13311.ProgramModes.BaseMode;
 
 public class PrintTranslationsMode extends BaseMode {
 
-    public final static String TITLE = "Print translation of words";
+    public static final String TITLE = "Print translation of words";
 
     @Override
     protected void printWord(Word word) {
-        int countOfTranslation = word.getTranslationsOfAWord().length;
+        printTranslations(word);
+    }
 
-        if (countOfTranslation == 1) {
-            System.out.println(word.getTranslationsOfAWord()[0]);
+    public static void printTranslations(Word word) {
+        String[] translations = word.getTranslationsOfAWord();
+
+        if (translations.length == 1) {
+            System.out.println(translations[0]);
         } else {
-            for (int i = 0; i < countOfTranslation; i++) {
-                System.out.printf("%d. %s\n", i + 1, word.getTranslationsOfAWord()[i]);
+            for (int i = 0; i < translations.length; i++) {
+                System.out.printf("%d. %s\n", i + 1, translations[i]);
             }
         }
     }
