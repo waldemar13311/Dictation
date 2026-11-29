@@ -40,8 +40,7 @@ public class Console {
     public static void showProgress(int processed, int total) {
         String progress = String.format("Progress: %d / %d", processed, total);
         int column = Math.max(1, terminalWidth() - progress.length() + 1);
-        // сохранить позицию курсора, вывести прогресс в правом верхнем углу, вернуть курсор
-        System.out.printf("\u001B[s\u001B[1;%dH%s\u001B[u", column, progress);
+        System.out.printf("\u001B[s\u001B[1;%dH%s\n\u001B[u", column, progress);
         System.out.flush();
     }
 

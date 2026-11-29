@@ -21,7 +21,7 @@ public abstract class BaseMode implements Mode {
         List<Word> queue = new ArrayList<>(words);
         Collections.shuffle(queue, random);
         int total = queue.size();
-        int processed = 0;
+        int processed = 1;
 
         while (!queue.isEmpty()) {
             Console.clear();
