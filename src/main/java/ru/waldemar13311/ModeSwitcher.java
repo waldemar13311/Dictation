@@ -1,7 +1,7 @@
-package ru.vladimir13311;
+package ru.waldemar13311;
 
-import ru.vladimir13311.Model.Word;
-import ru.vladimir13311.ProgramModes.Mode;
+import ru.waldemar13311.Model.Word;
+import ru.waldemar13311.ProgramModes.Mode;
 
 import java.io.IOException;
 import java.util.ArrayList;

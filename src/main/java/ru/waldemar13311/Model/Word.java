@@ -1,4 +1,4 @@
-package ru.vladimir13311.Model;
+package ru.waldemar13311.Model;
 
 
 import java.util.Arrays;

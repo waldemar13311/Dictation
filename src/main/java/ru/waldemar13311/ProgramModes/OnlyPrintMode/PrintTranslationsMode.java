@@ -1,7 +1,7 @@
-package ru.vladimir13311.ProgramModes.OnlyPrintMode;
+package ru.waldemar13311.ProgramModes.OnlyPrintMode;
 
-import ru.vladimir13311.Model.Word;
-import ru.vladimir13311.ProgramModes.BaseMode;
+import ru.waldemar13311.Model.Word;
+import ru.waldemar13311.ProgramModes.BaseMode;
 
 public class PrintTranslationsMode extends BaseMode {
 

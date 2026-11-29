@@ -1,12 +1,12 @@
-package ru.vladimir13311.Model.Implementations;
+package ru.waldemar13311.Model.Implementations;
 
 import org.apache.commons.text.WordUtils;
 import org.json.simple.JSONArray;
 import org.json.simple.JSONObject;
 import org.json.simple.parser.JSONParser;
 import org.json.simple.parser.ParseException;
-import ru.vladimir13311.Model.DBDriver;
-import ru.vladimir13311.Model.Word;
+import ru.waldemar13311.Model.DBDriver;
+import ru.waldemar13311.Model.Word;
 
 import java.io.FileReader;
 import java.io.IOException;

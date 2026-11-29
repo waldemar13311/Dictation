@@ -2,7 +2,7 @@ plugins {
     id 'java'
 }
 
-group 'ru.vladimir13311'
+group 'ru.waldemar13311'
 version '1.0-SNAPSHOT'
 
 repositories {
@@ -19,7 +19,7 @@ jar {
     duplicatesStrategy = DuplicatesStrategy.EXCLUDE
 
     manifest {
-        attributes 'Main-Class': 'ru.vladimir13311.Main'
+        attributes 'Main-Class': 'ru.waldemar13311.Main'
     }
 
     from {

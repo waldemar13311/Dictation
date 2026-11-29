@@ -1,4 +1,4 @@
-package ru.vladimir13311.ProgramModes;
+package ru.waldemar13311.ProgramModes;
 
 import java.io.BufferedReader;
 import java.io.IOException;
